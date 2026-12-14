@@ -259,12 +259,6 @@ const sourceProjects = [
         ),
       },
     ],
-    links: [
-      {
-        label: 'GitHub: Car-Ching',
-        href: 'https://github.com/jamescscoleman/Car-Ching-App',
-      },
-    ],
   },
 
   {
@@ -447,9 +441,6 @@ const sourceProjects = [
         ),
       },
     ],
-    links: [
-      { label: 'GitHub: DrinkyCAD', href: 'https://github.com/jamescscoleman/DrinkyCAD' },
-    ],
     gallery: [
       {
         src: '/DrinkyCAD.png',
@@ -485,12 +476,6 @@ const sourceProjects = [
         ),
       },
     ],
-    links: [
-      {
-        label: 'CAD files: Old Project Archive',
-        href: 'https://github.com/jamescscoleman/Old-Project-Archive',
-      },
-    ],
   },
 
   {
@@ -523,10 +508,6 @@ const sourceProjects = [
       },
     ],
     links: [
-      {
-        label: 'Downloadable designs',
-        href: 'https://github.com/jamescscoleman/BestDayUSADesigns',
-      },
       { label: 'Etsy shop', href: 'https://www.etsy.com/shop/BestDayUSA' },
     ],
     gallery: [
